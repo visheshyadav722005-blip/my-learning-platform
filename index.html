@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Learning Platform</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #172033;
+}
+
+header {
+  background: #142b52;
+  color: white;
+  padding: 22px 7%;
+}
+
+header h1 {
+  font-size: 25px;
+}
+
+header p {
+  margin-top: 8px;
+  color: #dbeafe;
+}
+
+nav {
+  background: #ffffff;
+  padding: 16px 7%;
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 8px #00000010;
+}
+
+nav a {
+  color: #142b52;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  padding: 55px 7%;
+  background: linear-gradient(120deg, #173b70, #2879bd);
+  color: white;
+}
+
+.hero h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  line-height: 1.7;
+  max-width: 600px;
+}
+
+.container {
+  padding: 35px 7%;
+}
+
+.container h2 {
+  margin-bottom: 20px;
+}
+
+.classes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: white;
+  padding: 23px 15px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 12px #00000010;
+}
+
+.card h3 {
+  color: #1763a6;
+  font-size: 23px;
+}
+
+.card p {
+  margin-top: 8px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.subjects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 15px;
+}
+
+.subject {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  font-weight: bold;
+  text-align: center;
+}
+
+footer {
+  background: #142b52;
+  color: white;
+  padding: 25px;
+  text-align: center;
+  margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>My Learning Platform</h1>
+  <p>Your Learning, Your Future</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#classes">Classes</a>
+  <a href="#subjects">Subjects</a>
+  <a href="#about">About</a>
+</nav>
+
+<section class="hero" id="home">
+  <h2>Welcome to Your Learning Platform!</h2>
+  <p>
+    Learn better, practice smarter and achieve your goals.
+    Quality learning resources for students from Class 6 to 12.
+  </p>
+</section>
+
+<section class="container" id="classes">
+  <h2>Choose Your Class</h2>
+
+  <div class="classes">
+    <div class="card"><h3>Class 6</h3><p>Explore Learning</p></div>
+    <div class="card"><h3>Class 7</h3><p>Explore Learning</p></div>
+    <div class="card"><h3>Class 8</h3><p>Explore Learning</p></div>
+    <div class="card"><h3>Class 9</h3><p>Explore Learning</p></div>
+    <div class="card"><h3>Class 10</h3><p>Explore Learning</p></div>
+    <div class="card"><h3>Class 11</h3><p>Explore Learning</p></div>
+    <div class="card"><h3>Class 12</h3><p>Explore Learning</p></div>
+  </div>
+</section>
+
+<section class="container" id="subjects">
+  <h2>Our Subjects</h2>
+
+  <div class="subjects">
+    <div class="subject">Mathematics</div>
+    <div class="subject">Science</div>
+    <div class="subject">English</div>
+    <div class="subject">Hindi</div>
+    <div class="subject">Social Science</div>
+    <div class="subject">Computer</div>
+  </div>
+</section>
+
+<section class="container" id="about">
+  <h2>About Our Platform</h2>
+  <p>
+    My Learning Platform is designed to make education
+    accessible and easy for every student.
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 My Learning Platform</p>
+  <p>Learn Today, Lead Tomorrow.</p>
+</footer>
+
+</body>
+</html>
